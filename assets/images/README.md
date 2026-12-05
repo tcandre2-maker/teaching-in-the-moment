@@ -34,3 +34,8 @@ This guide matches the current instructional sequence in `index.html`. The appro
 - [x] Section 4 uses Image 4.
 - [x] Section 5 uses Image 5.
 - [x] No Image 6 or unapproved alternate image is referenced by learner-facing HTML.
+
+
+## Hosted asset delivery
+
+The learner-facing HTML uses absolute project-site paths rooted at /teaching-in-the-moment/ and versioned query strings for the approved images and narration. Preserve this project path when changing deployment settings. The image files remain the original approved PNGs in this directory; the query strings are cache-busters, not renamed assets.

@@ -17,7 +17,8 @@ You will practice how to:
 - Use a current browser on a computer or tablet.
 - Turn on audio or connect headphones if you want to listen to narration.
 - You can read the transcript when audio is unavailable or when you prefer text.
-- Complete the diagnostic pre-assessment before opening the instructional sections.
+- Review the **Learning Objectives** screen before the diagnostic. Given realistic session descriptions and relevant written-plan excerpts, you will practice recognizing natural opportunities, matching authorized goals, selecting plan-consistent responses, and identifying when BCBA consultation is required. The stated objective benchmarks are at least 4/5 items for each of the first three objectives and all 5/5 critical scope/consultation items for Objective 4.
+- Complete the 20-item diagnostic pre-assessment after reviewing the objectives and before opening the instructional sections.
 - Work through the scenarios thoughtfully. They are fictional practice cases, not directions for a specific client.
 
 ## How to use the activities
@@ -32,13 +33,13 @@ Select the labeled term or control to reveal its explanation. Some notes provide
 Drag an example into its matching category. If drag-and-drop is difficult or unavailable, select an example first and then select the category. The activity is designed to support mouse, touch, and keyboard interaction.
 
 ### Branching scenarios
-Read the scenario and choose the response you believe is most consistent with the written plan. Your selection determines the next scenario state and the feedback you receive. Read the consequence and clinical explanation before continuing. You may restart a practice scenario when that option is provided.
+Read the scenario and choose the response you believe is most consistent with the written plan. Each Section 5 clinical case contains five connected decision points. Your selection affects the next situation or recovery prompt and the feedback you receive. Read the clinical explanation before continuing. You may restart a practice scenario when that option is provided.
 
 ### Plan interpretation
 Select each treatment-plan annotation to review what that plan component tells you to verify before acting.
 
 ### Audio and transcripts
-Use the play control to start narration. Use the pause/resume control when available. Open the transcript control to read the narration. Audio is optional; the text content remains the primary reference.
+Select the narration play control to load the audio player. Native audio controls appear in the same row so you can play, pause, and resume. If playback does not start automatically, use the native player controls or select **Open narration file**. Open the transcript control to read the narration. Audio is optional; the text content remains the primary reference.
 
 ## Your decision-making framework
 

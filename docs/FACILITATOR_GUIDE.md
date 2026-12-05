@@ -18,14 +18,14 @@ The module emphasizes observable learner behavior, treatment-plan alignment, lea
 
 ## 2. Learning objectives
 
-By the end of the program, participants should be able to:
+By the end of the program, **given realistic fictional ABA-session descriptions and relevant excerpts from current, BCBA-authorized treatment plans**, participants should be able to:
 
-1. Recognize appropriate incidental-teaching opportunities and distinguish them from nonexamples.
-2. Connect naturally occurring activities to relevant authorized treatment-plan goals without independently changing a protocol.
-3. Select implementation responses consistent with the written plan: observe, recognize or use an authorized opportunity, allow the planned response opportunity, prompt only as prescribed, reinforce as written, and record as directed.
-4. Identify when BCBA consultation is required because a clinically meaningful procedural detail is missing, unclear, or outside the RBT's authorized role.
+1. Recognize natural opportunities and distinguish them from contrived barriers or situations requiring more information. **Success criterion:** at least 4 of 5 opportunity-recognition items correct.
+2. Match an observed action and setting to the most relevant authorized treatment-plan goal. **Success criterion:** at least 4 of 5 goal-alignment items correct.
+3. Select the next response consistent with the written sequence for response opportunities, prompting, naturally related consequences, and recording. **Success criterion:** at least 4 of 5 implementation-decision items correct.
+4. Protect scope, communication, assent, and safety by recognizing when the plan does not authorize a change and BCBA consultation is required. **Critical criterion:** all 5 of 5 designated scope/consultation items correct.
 
-The assessment blueprint allocates five diagnostic and five final items to each objective. The final assessment requires at least 16/20 correct overall and all five designated scope/consultation items correct. See `ASSESSMENT_BLUEPRINT.md` for the detailed structure.
+A new learner-facing objectives screen appears between Welcome and the diagnostic. The assessment blueprint allocates five diagnostic and five final items to each objective. Final mastery remains at least 16/20 correct overall and all five designated scope/consultation items correct. See ASSESSMENT_BLUEPRINT.md for the detailed structure.
 
 ## 3. Materials and technology
 
@@ -42,8 +42,8 @@ Do not use identifiable client records, actual client names, or confidential tre
 ## 4. Before the session
 
 1. Open the hosted course URL or launch `index.html` from a local web server. Do not rely on a private GitHub source page as the learner-facing course.
-2. Confirm that the landing page loads and that the images appear.
-3. Test at least one narration control and confirm the transcript is available.
+2. Confirm that the landing page loads and that the approved Gem Rivera illustration appears.
+3. Test at least one narration control. After selecting Play, confirm that the native audio player appears and can play/pause; verify the transcript is available.
 4. Test one flip card, one drag-and-match item, one click-to-select match, one plan annotation, one branching scenario, and one section navigation control.
 5. Confirm that the learner can access the diagnostic before instruction and that instructional links remain gated until the diagnostic is completed.
 6. Confirm that the final assessment and results screen are reachable.
@@ -56,7 +56,7 @@ Do not use identifiable client records, actual client names, or confidential tre
 
 | Component | Target time | Facilitator role |
 |---|---:|---|
-| Welcome and diagnostic pre-assessment | 12 min | Explain that the diagnostic is for baseline information, not a mastery gate. |
+| Welcome, learning objectives, and diagnostic pre-assessment | 12 min | Review the conditions and success criteria, then explain that the diagnostic is for baseline information, not a mastery gate. |
 | Section 1: Teaching Happens Everywhere | 3 min | Ask learners to distinguish observation from arranging a teaching trial. |
 | Section 2: What Counts as Incidental Teaching? | 5 min | Reinforce natural context, motivation, and the difference between an opportunity and a manufactured barrier. |
 | Section 3: Spot the Opportunity | 5 min | Prompt learners to identify observable cues before selecting a response. |
@@ -108,7 +108,7 @@ A passing score indicates performance on this digital knowledge/application asse
 |---|---|
 | Course does not load | Confirm the hosted URL or local server is running. Avoid opening a local file path if the course depends on relative assets. |
 | Images are missing | Confirm the `assets/images` folder is present beside `index.html` and that the course was deployed with the full asset directory. |
-| Audio does not play | Check device volume, browser site permissions, and the audio file path. Use the visible transcript as the equivalent text alternative. |
+| Audio does not play | Select the narration button and use the native audio controls that appear. If playback still fails, select the Open narration file link, check device volume and browser permissions, and use the transcript as the text alternative. Confirm the hosted audio path begins /teaching-in-the-moment/assets/audio/narration/. |
 | Drag-and-drop is difficult | Use the click-to-select interaction: select the example, then select its category. |
 | Animation is not visible | Check the device's reduced-motion setting. Core information and interaction should remain available without animation. |
 | Progress or score is not retained | The current prototype uses browser-local storage where available. Use the same browser and profile; private browsing or cleared site data may reset progress. |
@@ -127,6 +127,7 @@ Record Pass, Needs Revision, or Not Tested for each item:
 - Audio plays and transcripts are available.
 - Matching works by drag-and-drop.
 - Matching also works by click/touch selection.
+- Each Section 5 clinical decision pathway presents five connected decisions, changes the next situation based on the earlier choice, and provides feedback and a pathway summary.
 - Branching choices change the next scenario state and feedback.
 - Plan annotations open the correct explanation.
 - Scope/consultation feedback is clinically appropriate.
